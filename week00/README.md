@@ -30,6 +30,8 @@ python week00/example/count-even.py
 
 ## D-1 · PR에 질문 남기기
 
+먼저 이하늘의 제출 요약을 읽고, 정가온의 질문과 이하늘의 답변을 확인합니다. 리뷰 뒤에는 `[0, -2, -1]`을 검증 표에 추가했습니다. [실제 예시 PR](https://github.com/kjs83036/codyssey-algorithm-study/pull/1) · [코드 줄에 달린 질문과 답변](https://github.com/kjs83036/codyssey-algorithm-study/pull/1/files#discussion_r4754366686)
+
 PR의 **Conversation**에서 제출 요약을 확인하고, **Files changed**에서 질문할 코드 줄 옆의 `+`를 누릅니다. 질문을 입력한 뒤 **Start a review → Submit review → Comment**로 게시합니다. 답변할 때는 해당 질문 아래에 댓글을 답니다. [GitHub 리뷰 안내](https://docs.github.com/en/pull-requests/get-started/reviewing-pull-requests-quickstart)
 
 ## 1주차에 적용하기
