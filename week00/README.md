@@ -36,4 +36,4 @@ PR의 **Conversation**에서 제출 요약을 확인하고, **Files changed**에
 
 ## 1주차에 적용하기
 
-[풀이 템플릿](../templates/solution.md)을 복사해 자기 GitHub 아이디 폴더에 기록합니다. 공통 2문제와 개별 발표 1문제를 PR 하나로 제출합니다. [1주차 제출 안내](../week01/README.md)
+[풀이 템플릿](../templates/solution.md)을 복사해 자기 GitHub 아이디 폴더에 기록합니다. 공통 2문제와 각자 고른 발표 1문제를 PR 하나로 제출합니다. [1주차 제출 안내](../week01/README.md)
