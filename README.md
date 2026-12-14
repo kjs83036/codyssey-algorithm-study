@@ -13,10 +13,10 @@
 | 주차 | 주제 | 공통 문제 |
 |---|---|---|
 | 1주 | 배열·문자열 순회와 시간복잡도 | [10871 X보다 작은 수](https://acmicpc.net/problem/10871) · [8958 OX퀴즈](https://acmicpc.net/problem/8958) |
-| 2주 | 해시(Map·Set) | [14425 문자열 집합](https://acmicpc.net/problem/14425) · [1302 베스트셀러](https://acmicpc.net/problem/1302) |
-| 3주 | 스택·큐 | [10773 제로](https://acmicpc.net/problem/10773) · [2164 카드2](https://acmicpc.net/problem/2164) |
-| 4주 | 정렬·이분탐색 및 시즌 1 회고 | [11650 좌표 정렬하기](https://acmicpc.net/problem/11650) · [1920 수 찾기](https://acmicpc.net/problem/1920) |
-| 5주 | 재귀·완전탐색·백트래킹 | [2798 블랙잭](https://acmicpc.net/problem/2798) · [15649 N과 M (1)](https://acmicpc.net/problem/15649) |
-| 6주 | 트리·힙 | [1991 트리 순회](https://acmicpc.net/problem/1991) · [1927 최소 힙](https://acmicpc.net/problem/1927) |
-| 7주 | 일반 그래프·격자 DFS/BFS | [2606 바이러스](https://acmicpc.net/problem/2606) · [2178 미로 탐색](https://acmicpc.net/problem/2178) |
-| 8주 | DP(동적 계획법) 기초 및 최종 회고 | [2748 피보나치 수 2](https://acmicpc.net/problem/2748) · [11048 이동하기](https://acmicpc.net/problem/11048) |
+| 2주 | [해시(Map·Set)](week02/README.md) | [14425 문자열 집합](https://acmicpc.net/problem/14425) · [1302 베스트셀러](https://acmicpc.net/problem/1302) |
+| 3주 | [스택·큐](week03/README.md) | [10773 제로](https://acmicpc.net/problem/10773) · [2164 카드2](https://acmicpc.net/problem/2164) |
+| 4주 | [정렬·이분탐색 및 시즌 1 회고](week04/README.md) | [11650 좌표 정렬하기](https://acmicpc.net/problem/11650) · [1920 수 찾기](https://acmicpc.net/problem/1920) |
+| 5주 | [재귀·완전탐색·백트래킹](week05/README.md) | [2798 블랙잭](https://acmicpc.net/problem/2798) · [15649 N과 M (1)](https://acmicpc.net/problem/15649) |
+| 6주 | [트리·힙](week06/README.md) | [1991 트리 순회](https://acmicpc.net/problem/1991) · [1927 최소 힙](https://acmicpc.net/problem/1927) |
+| 7주 | [일반 그래프·격자 DFS/BFS](week07/README.md) | [2606 바이러스](https://acmicpc.net/problem/2606) · [2178 미로 탐색](https://acmicpc.net/problem/2178) |
+| 8주 | [DP(동적 계획법) 기초 및 최종 회고](week08/README.md) | [2748 피보나치 수 2](https://acmicpc.net/problem/2748) · [11048 이동하기](https://acmicpc.net/problem/11048) |
