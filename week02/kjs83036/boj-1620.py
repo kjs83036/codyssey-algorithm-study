@@ -2,14 +2,16 @@ import sys
 
 input = sys.stdin.readline
 
-n, m = map(int, input().split())
-pokemon = {}
+a, b = map(int, input().rstrip("\n").split())
 
-for number in range(1, n + 1):
-    name = input().rstrip("\n")
-    pokemon[name] = str(number)
-    pokemon[str(number)] = name
+dict_v1 = {}
+dict_v2={}
 
-for _ in range(m):
-    query = input().rstrip("\n")
-    print(pokemon[query])
+for i in range(a):
+    word = input().rstrip("\n")
+    dict_v1[word] = str(i + 1)
+dict_v2 = {v:k for k, v in dict_v1.items() }
+dict_merge = dict_v1 | dict_v2
+for j in range(b):
+    word_or_number = input().rstrip("\n")
+    print(dict_merge[word_or_number])
