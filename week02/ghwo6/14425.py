@@ -66,5 +66,9 @@ for S in range(m):      # S = 0, 1, 2, 3, ... , M
         result += 1
     # 초기화
     flag =False
+
+    # if str_m in set_a:
+    #     result+=1
+    
 print(result)
 

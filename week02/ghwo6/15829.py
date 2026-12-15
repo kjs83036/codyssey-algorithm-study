@@ -15,12 +15,14 @@ if len(second_line) != first_line:
     sys.exit()
     
 r = 31
-# M = 1234567891
+M = 1234567891
 h = 0
-# H = 0
+H = 0
 
 for i in range(first_line):
     h += (ord(second_line[i])-96) * (r ** i)
 
+H = h % M
 
-print(h)
+
+print(H)
